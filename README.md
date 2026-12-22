@@ -62,3 +62,4 @@ Learn to ride the delay time by hand before you touch the LFO. Set the colourati
 u-he Colour Copy is a plugin by u-he. Windows is a trademark of Microsoft Corporation. Plugin behaviour and available parameters may change between releases, so consult the vendor documentation for the current version.
 
 <!-- m:a189889110 -->
+
